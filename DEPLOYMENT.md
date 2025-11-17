@@ -1,9 +1,7 @@
 Despliegue en XAMPP (resumen rápido)
 
 1. Instala XAMPP y asegúrate de que Apache y MySQL estén activos.
-2. Crea la base de datos `halloween` e importa las tablas descritas en `README.md`. Ejemplo de comandos SQL:
-
-```sql
+2. Crea la base de datos `halloween` e importa las tablas descritas en `README.md`. 
 CREATE DATABASE IF NOT EXISTS halloween CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 USE halloween;
 -- Crea tablas (asegúrate de adaptar tipos si es necesario)
@@ -41,6 +39,5 @@ CREATE TABLE IF NOT EXISTS `votos` (
 Notas de seguridad y funcionamiento:
 - Las contraseñas se almacenan con `password_hash`.
 - Las consultas usan PDO con sentencias preparadas para evitar inyección SQL.
-- La subida de imágenes guarda el archivo en `imagenes/` y también almacena el blob en la BD (opcional).
+- La subida de imágenes guarda el archivo en `imagenes/`.
 
-Si quieres que prepare scripts de prueba o fixtures para poblar la BD automáticamente, dímelo y los añado.
